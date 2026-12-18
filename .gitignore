@@ -1,0 +1,8 @@
+# Visual Studio cache / IntelliSense
+.vs/
+*.ipch
+*.db
+*.VC.db
+x64/
+Debug/
+Release/
